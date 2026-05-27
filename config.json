@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingeender",
+        "uuid": 22667228,
+        "checksum": "acxbmb"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
